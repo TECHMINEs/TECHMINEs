@@ -47,7 +47,7 @@ Away from the editor, I head business development and PR at MTTN, Manipal's stud
     <td valign="top">
       <b><a href="https://github.com/TECHMINEs/ChainProof">ChainProof</a></b> &nbsp;·&nbsp; chain of custody for forensic evidence<br>
       Every hand-off from seizure to courtroom is hashed, pinned to IPFS and anchored on Polygon. A tampered record fails a three-way check (database, IPFS, chain), which anyone can run from the public verify portal. Transfers carry Groth16 proofs.<br>
-      <sub>Next.js 14 · TypeScript · PostgreSQL · Prisma · Solidity · IPFS · Redis</sub><br>
+      <sub>Next.js 16 · TypeScript · PostgreSQL · Prisma · Solidity · IPFS · Redis</sub><br>
       <a href="https://techmines.github.io/ChainProof/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/TECHMINEs/ChainProof">Source</a>
     </td>
   </tr>
@@ -67,8 +67,8 @@ Away from the editor, I head business development and PR at MTTN, Manipal's stud
       <a href="https://github.com/TECHMINEs/Nexora"><img src="https://techmines.github.io/logos/nexora/mark.svg" width="56" alt="Nexora"></a>
     </td>
     <td valign="top">
-      <b><a href="https://github.com/TECHMINEs/Nexora">Nexora</a></b> &nbsp;·&nbsp; pre-disaster resilience for industrial sites<br>
-      Models how floods, cyclones, toxic releases and grid outages would hit a facility: exposed assets, dependency chains, losses, insurance gaps and response access. Every number traces back to its source, and 377 golden assertions check the engines. It runs on synthetic facility data.<br>
+      <b><a href="https://github.com/TECHMINEs/Nexora">Nexora</a></b> &nbsp;·&nbsp; building design and disaster risk<br>
+      Plans a new building against Indian city rules, and estimates what a flood, cyclone, earthquake, fire or long power cut would cost one that already stands, including what insurance would not pay. Every number traces back to its source, and 610 golden assertions check the engines. Everything runs in the browser, in English and Hindi.<br>
       <sub>TypeScript (strict) · Next.js 14 · React · Tailwind · Radix UI</sub><br>
       <a href="https://techmines.github.io/Nexora/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/TECHMINEs/Nexora">Source</a>
     </td>
