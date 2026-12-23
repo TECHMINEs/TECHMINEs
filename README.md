@@ -69,7 +69,7 @@ Away from the editor, I head business development and PR at MTTN, Manipal's stud
     <td valign="top">
       <b><a href="https://github.com/TECHMINEs/Nexora">Nexora</a></b> &nbsp;·&nbsp; building design and disaster risk<br>
       Plans a new building against Indian city rules, and estimates what a flood, cyclone, earthquake, fire or long power cut would cost one that already stands, including what insurance would not pay. Every number traces back to its source, and 610 golden assertions check the engines. Everything runs in the browser, in English and Hindi.<br>
-      <sub>TypeScript (strict) · Next.js 14 · React · Tailwind · Radix UI</sub><br>
+      <sub>TypeScript (strict) · Next.js 16 · React · Tailwind · Radix UI</sub><br>
       <a href="https://techmines.github.io/Nexora/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/TECHMINEs/Nexora">Source</a>
     </td>
   </tr>
